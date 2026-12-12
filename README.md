@@ -1,4 +1,13 @@
 # Brain-function
+
+## Brain Function Visualisation
+
+Explore six labelled areas on an SVG brain illustration, including the cerebellum and brain stem. The page pairs the diagram with a panel for the selected part.
+
+Use the region selector while looking at the illustration, then compare how the title and description change. Treat the content as a visual demo rather than a medical reference.
+
+**Project files:** [index.html](./index.html) · [script.js](./script.js) · [main.css](./main.css)
+
 What is the brain? The brain is a complex organ that controls thought, memory, emotion, touch, motor skills, vision, breathing, temperature, hunger and every process that regulates our body.
 
 ![Brain](https://github.com/AndyMagwayer/Brain-function/blob/main/gif1.gif)
@@ -99,6 +108,3 @@ The cerebral cortex is divided into two halves, or hemispheres. It is covered wi
 ![Image alt](https://github.com/AndyMagwayer/Brain-function/blob/main/gifbrain.gif)
 
 HI all newcomers,and welcome . I am really happy to see u in my GitHUb page, in this project you can see and get knowledgr from manofuctional website ,which is done for education
-
-
-
