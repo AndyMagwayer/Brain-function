@@ -1,4 +1,11 @@
 # Brain-function
+
+## How the label panel is populated
+
+In [script.js](script.js), `SELECTORS` maps each SVG region to its markup, and `info.brain` pairs the region with a title, description and highlight list. Hovering a region writes its text into the panel, then highlights the associated items; leaving the region removes those item classes.
+
+The [entry page](index.html) pulls jQuery and Underscore from a CDN. If the SVG is visible but hovering does not fill the panel, check those requests before changing selectors. Keep the display copy and matching SVG selector together when making edits.
+
 What is the brain? The brain is a complex organ that controls thought, memory, emotion, touch, motor skills, vision, breathing, temperature, hunger and every process that regulates our body.
 
 ![Brain](https://github.com/AndyMagwayer/Brain-function/blob/main/gif1.gif)
