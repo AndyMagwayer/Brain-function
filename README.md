@@ -1,3 +1,9 @@
+## Check the selected-state colors
+
+The stylesheet gives brain regions separate active-state selectors, including `frontal_lobe` and `cerebellum`. After changing colors, click two labeled regions in sequence and check that each active label is still distinguishable from the inactive ones.
+
+**Source to inspect:** [`index.html`](index.html), [`main.css`](main.css), [`script.js`](script.js).
+
 # Brain-function
 What is the brain? The brain is a complex organ that controls thought, memory, emotion, touch, motor skills, vision, breathing, temperature, hunger and every process that regulates our body.
 
