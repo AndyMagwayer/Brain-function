@@ -100,5 +100,6 @@ The cerebral cortex is divided into two halves, or hemispheres. It is covered wi
 
 HI all newcomers,and welcome . I am really happy to see u in my GitHUb page, in this project you can see and get knowledgr from manofuctional website ,which is done for education
 
+## Why the function list order changes
 
-
+[`script.js`](script.js) flattens the regions’ highlight arrays, removes duplicate keys, and shuffles the result. Reloads can change the side-list order without changing which labels belong to each region. For stable screenshots or visual tests, check the shuffle call rather than the SVG.
