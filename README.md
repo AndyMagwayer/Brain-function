@@ -100,5 +100,6 @@ The cerebral cortex is divided into two halves, or hemispheres. It is covered wi
 
 HI all newcomers,and welcome . I am really happy to see u in my GitHUb page, in this project you can see and get knowledgr from manofuctional website ,which is done for education
 
+## Where the path drawing effect comes from
 
-
+[`main.css`](main.css) combines a stroke dash array and initial dash offset of 1000 with the `dash` animation. If you replace the SVG outlines with paths of a different length, adjust the dash values along with the markup or the line can draw fully too early or not draw completely.
