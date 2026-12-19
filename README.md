@@ -100,5 +100,6 @@ The cerebral cortex is divided into two halves, or hemispheres. It is covered wi
 
 HI all newcomers,and welcome . I am really happy to see u in my GitHUb page, in this project you can see and get knowledgr from manofuctional website ,which is done for education
 
+## Check the extra stylesheet request
 
-
+[index.html](index.html) loads the root [main.css](main.css) and also references `assets/stylesheets/css/main.css`, which is absent from this checkout. During a local preview, distinguish that missing legacy path from a failure to load the actual root stylesheet before troubleshooting layout.
