@@ -100,5 +100,6 @@ The cerebral cortex is divided into two halves, or hemispheres. It is covered wi
 
 HI all newcomers,and welcome . I am really happy to see u in my GitHUb page, in this project you can see and get knowledgr from manofuctional website ,which is done for education
 
+## Hover is not a keyboard activation path
 
-
+The region update in [script.js](script.js) is attached with jQuery’s `hover()` helper. When adapting this diagram for keyboard or touch navigation, add an explicit focus or activation path and verify that it updates the same panel. Changing only the cursor styling does not make the controls keyboard usable.
