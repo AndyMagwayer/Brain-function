@@ -100,5 +100,6 @@ The cerebral cortex is divided into two halves, or hemispheres. It is covered wi
 
 HI all newcomers,and welcome . I am really happy to see u in my GitHUb page, in this project you can see and get knowledgr from manofuctional website ,which is done for education
 
+## Keep a placeholder for the generated filter items
 
-
+The `.tdc-main-right-filter` element starts empty in [index.html](index.html). [script.js](script.js) appends the generated items into that container; replacing it with a static list without updating initialization can display duplicate labels.
