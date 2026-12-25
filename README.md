@@ -102,3 +102,8 @@ HI all newcomers,and welcome . I am really happy to see u in my GitHUb page, in 
 
 
 
+
+
+## Shared function keys across brain regions
+
+In [script.js](script.js), each region has a `highlight` array whose entries map to `item-<function>` classes, and the generated list deduplicates these keys. For example `visual_perception` appears in occipital, parietal and temporal entries. Reusing an existing exact key highlights one shared list item; a typo creates a separate label. Check the generated list before adding duplicate markup.
