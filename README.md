@@ -100,5 +100,6 @@ The cerebral cortex is divided into two halves, or hemispheres. It is covered wi
 
 HI all newcomers,and welcome . I am really happy to see u in my GitHUb page, in this project you can see and get knowledgr from manofuctional website ,which is done for education
 
+## Check description overflow at narrow widths
 
-
+[main.css](main.css) gives the left information panel 20% of the viewport width and uses 25px titles and 20px descriptions; the overall panel height is 100vh. Inspect the longest region description at a phone-sized viewport. In a responsive adaptation, stack the information and visual panels or make the text area scroll independently rather than reducing all label fonts.
