@@ -100,5 +100,6 @@ The cerebral cortex is divided into two halves, or hemispheres. It is covered wi
 
 HI all newcomers,and welcome . I am really happy to see u in my GitHUb page, in this project you can see and get knowledgr from manofuctional website ,which is done for education
 
+## Handle missing descriptions when switching regions
 
-
+The `frontal_lobe` record in [script.js](script.js) defines a title and highlight list but no `description`. The hover handler passes `part.description` to jQuery's `.html()`, so an undefined value leaves the previous description rather than reliably replacing it. Hover another region first, then the frontal lobe; check that the panel does not present stale text. An adaptation should supply verified content or explicitly clear the description for an incomplete record.
