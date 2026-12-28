@@ -100,5 +100,6 @@ The cerebral cortex is divided into two halves, or hemispheres. It is covered wi
 
 HI all newcomers,and welcome . I am really happy to see u in my GitHUb page, in this project you can see and get knowledgr from manofuctional website ,which is done for education
 
+## Distinguish hover highlight from persistent description
 
-
+In [script.js](script.js), the pointer-enter handler updates the title and description, while pointer-leave only removes the region and `active` classes from filter items. Consequently the last description remains visible after leaving a region, even though the highlights clear. If adding a neutral state, decide whether the explanatory panel should persist or clear independently of the highlights.
