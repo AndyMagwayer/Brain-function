@@ -100,5 +100,6 @@ The cerebral cortex is divided into two halves, or hemispheres. It is covered wi
 
 HI all newcomers,and welcome . I am really happy to see u in my GitHUb page, in this project you can see and get knowledgr from manofuctional website ,which is done for education
 
+## Keep filter text readable without losing focus cues
 
-
+Inactive filter labels in [main.css](main.css) use opacity 0.3, while active labels become opaque white on region-dependent colors. The opacity affects the whole label, not just the background. In an accessible adaptation, retain legible inactive text and add a distinct active marker rather than relying on dimming and color alone; compare both states.
