@@ -100,5 +100,6 @@ The cerebral cortex is divided into two halves, or hemispheres. It is covered wi
 
 HI all newcomers,and welcome . I am really happy to see u in my GitHUb page, in this project you can see and get knowledgr from manofuctional website ,which is done for education
 
+## Consolidate duplicated document landmarks
 
-
+The checked-in [index.html](index.html) contains an additional `html`, `head` and `body` block inside the existing body. A browser may repair that markup rather than produce a nested document. When integrating the visualization into a site, keep only a single outer document shell and move font/stylesheet links to its head. Verify that the `.tdc-main` container remains in the actual body and that scripts still initialize.
