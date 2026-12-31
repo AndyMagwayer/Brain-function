@@ -100,5 +100,6 @@ The cerebral cortex is divided into two halves, or hemispheres. It is covered wi
 
 HI all newcomers,and welcome . I am really happy to see u in my GitHUb page, in this project you can see and get knowledgr from manofuctional website ,which is done for education
 
+## Rendering explanatory text and external data
 
-
+[script.js](script.js) contains all six region records locally, including a description for `frontal_lobe`. Descriptions are inserted via jQuery `.html()` and may contain formatting such as `<br>`. If adapting the page to accept externally supplied content, use plain text rendering by default and an explicit allowlist for any permitted formatting; the current hard-coded content is not an input-sanitization mechanism. This is an interaction demo, not a clinically validated reference.
