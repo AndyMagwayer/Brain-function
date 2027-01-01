@@ -100,5 +100,6 @@ The cerebral cortex is divided into two halves, or hemispheres. It is covered wi
 
 HI all newcomers,and welcome . I am really happy to see u in my GitHUb page, in this project you can see and get knowledgr from manofuctional website ,which is done for education
 
+## Keep SVG definition identifiers unique when editing the diagram
 
-
+The SVG regions in [index.html](index.html) repeat identifiers such as `Layer_2` and `Layer_2-2`. These are currently group labels in separate inline diagrams, but they are not unique document IDs. If introducing `href`, masks, clips, gradients or CSS ID selectors, give each region its own prefixed identifiers and update its references instead of targeting the shared names.
